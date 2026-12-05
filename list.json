@@ -1,7 +1,9 @@
 {
-  "count":"2",
+  "count":"3",
   "1name":"reliquified_twilight_forest",
   "1url":"https://cdn.modrinth.com/data/zpFCv1jC/versions/9UsckWGL/reliquified_twilight_forest-1.21.1-0.5.3.jar?mr_download_reason=standalone",
   "2name":"more_relics",
-  "2url":"https://www.curseforge.com/minecraft/mc-mods/more-relics/download/10014604"
+  "2url":"https://www.curseforge.com/minecraft/mc-mods/more-relics/download/10014604",
+  "3name":"relics",
+  "3url":"https://cdn.modrinth.com/data/OCJRPujW/versions/T5GaOUso/relics-1.21.1-0.12.13.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
 }
