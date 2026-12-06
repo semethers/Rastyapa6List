@@ -73,7 +73,7 @@
   "35name":"glitch_core",
   "35url":"https://cdn.modrinth.com/data/s3dmwKy5/versions/S2TfWrZR/GlitchCore-neoforge-1.21.1-2.1.0.2.jar?mr_download_reason=standalone",
   "36name":"apex_arcana",
-  "36url":"",
+  "36url":"https://github.com/semethers/Rastyapa6List/raw/refs/heads/main/grandsigil-1.21.1-neoforge-1.6.2.jar",
   "37name":"hex_cast",
   "37url":"https://cdn.modrinth.com/data/lZGsiJ1L/versions/3qkLQwpf/hexcast-neoforged-1.21.1-0.11.1-19%2Bneoforge.1.21.1.jar?mr_download_reason=standalone",
   "38name":"iron-chests",
@@ -111,7 +111,7 @@
   "53name":"paucal",
   "53url":"https://cdn.modrinth.com/data/TZo2wHFe/versions/zgpdzVKd/paucal-0.7.0%2Bneoforge-1.21.1.jar?mr_download_reason=standalone",
   "54name":"player_animator",
-  "54url":"",
+  "54url":"https://github.com/semethers/Rastyapa6List/raw/refs/heads/main/player-animation-lib-forge-2.0.4+1.21.1.jar",
   "55name":"r4sz",
   "55url":"https://github.com/semethers/Rastyapa6List/releases/download/R4szMod/r4sz-R6-neoforge-1.21.1.jar",
   "56name":"rastyapa4",
@@ -137,12 +137,12 @@
   "65url":"https://cdn.modrinth.com/data/fFEIiSDQ/versions/JuYIXjpy/supplementaries-1.21.1-4.1.4-neoforge.jar?mr_download_reason=standalone",
   "66name":"terrablender",
   "66url":"https://cdn.modrinth.com/data/kkmrDlKT/versions/6e8GCrLb/TerraBlender-neoforge-1.21.1-4.1.0.8.jar?mr_download_reason=standalone",
-  "67name":"the_twilight_forest",
-  "67url":"",
-  "68name":"voicechat",
-  "68url":"https://cdn.modrinth.com/data/9eGKb6K1/versions/iR08ksVF/voicechat-neoforge-1.21.1-2.6.27.jar?mr_download_reason=standalone",
-  "69name":"waystones",
-  "69url":"https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar?mr_download_reason=standalone"
+  "name":"the_twilight_forest",
+  "url":"",
+  "67name":"voicechat",
+  "67url":"https://cdn.modrinth.com/data/9eGKb6K1/versions/iR08ksVF/voicechat-neoforge-1.21.1-2.6.27.jar?mr_download_reason=standalone",
+  "68name":"waystones",
+  "68url":"https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar?mr_download_reason=standalone"
 }
 
 
