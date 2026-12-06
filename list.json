@@ -1,15 +1,4 @@
 {
-  "1name":"r4sz",
-  "1url":"https://github.com/semethers/Rastyapa6List/releases/download/R4szMod/r4sz-R6-neoforge-1.21.1.jar",
-  "2name":"rastyapa4",
-  "2url":"https://github.com/NoriakiJoot/Rastyapa-Mod/raw/refs/heads/main/rastyapa4-1.0.0.jar",
-  "3name":"more_relics",
-  "3url":"https://cdn.modrinth.com/data/NmYBBHLU/versions/vRi1nvmE/morerelics-1.8.0-forRelics-0.12.13-1.0-1.21.1.jar?mr_download_reason=standalone",
-  "4name":"relics",
-  "4url":"https://cdn.modrinth.com/data/OCJRPujW/versions/T5GaOUso/relics-1.21.1-0.12.13.jar?mr_download_reason=standalone",
-  "7name":"voicechat",
-  "7url":"https://cdn.modrinth.com/data/9eGKb6K1/versions/iR08ksVF/voicechat-neoforge-1.21.1-2.6.27.jar?mr_download_reason=standalone",
-  
   "1name":"ad_astra",
   "1url":"https://cdn.modrinth.com/data/3ufwT9JF/versions/9pnKHdCG/adastra-1.21.1-1.16.26-neoforge.jar?mr_download_reason=standalone",
   "2name":"aeroworks",
